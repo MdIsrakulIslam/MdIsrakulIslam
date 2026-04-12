@@ -13,7 +13,7 @@
 
 - 🌱 I’m currently learning **Redux,RTK query**
 
-- 💬 Ask me about **MEARN,ML**
+- 💬 Ask me about **MEARN , ML**
 
 - 📫 How to reach me **israkulislam@gmail.com**
 
